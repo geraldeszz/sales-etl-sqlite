@@ -1,0 +1,280 @@
+line_number;reason;date;product;seller;value
+4;missing_field;24/05/2026;Fonte 600W;;330,34
+53;missing_field;2026-03-13;Fonte 600W;Diego;
+167;missing_field;2026/06/07;Fonte 600W;Ana;
+237;missing_field;2026/06/09;Gabinete;Carla;
+328;missing_field;2026-01-23;Fonte 600W;;356,68
+377;missing_field;01/01/2026;Memoria RAM 16GB;;268,60
+397;missing_field;2026/01/27;Mouse;;94,23
+437;missing_field;2026/02/12;Mouse;;92,96
+440;missing_field;2026/05/28;Headset;Bruno;
+502;missing_field;2026-06-23;SSD 512GB;;304,56
+522;missing_field;2026-02-01;Memoria RAM 16GB;;295,08
+538;missing_field;2026-01-11;Webcam;;171,42
+562;missing_field;30/05/2026;Gabinete;;291,77
+629;missing_field;2026/04/03;Gabinete;Elisa;
+811;missing_field;2026-04-02;Mouse;Felipe;
+888;missing_field;29/06/2026;SSD 512GB;Diego;
+894;missing_field;25/01/2026;Gabinete;Bruno;
+1026;missing_field;01/04/2026;Teclado;;163,13
+1083;missing_field;2026/06/16;Teclado;;150,42
+1092;missing_field;2026/05/04;Cadeira;;730,41
+1141;missing_field;21/02/2026;Cadeira;;704,06
+1167;missing_field;05/03/2026;Memoria RAM 16GB;Ana;
+1182;missing_field;26/01/2026;Memoria RAM 16GB;Felipe;
+1197;missing_field;2026/04/04;Monitor;;928,44
+1240;missing_field;2026/05/17;Mouse;;81,16
+1255;missing_field;10/04/2026;Mouse;;95,16
+1256;missing_field;25/06/2026;Teclado;;159,79
+1291;missing_field;03/05/2026;Headset;Ana;
+1292;missing_field;12/01/2026;Fonte 600W;;322,09
+1317;missing_field;27/03/2026;Headset;;233,04
+1319;missing_field;25/05/2026;Gabinete;;272,65
+1364;missing_field;09/02/2026;Gabinete;Felipe;
+1398;missing_field;2026/03/04;Headset;;228,81
+1412;missing_field;2026-02-13;Mouse;;84,28
+1426;missing_field;27/04/2026;Headset;;266,17
+1447;missing_field;2026-04-29;SSD 512GB;;298,76
+1464;missing_field;2026-05-13;Mouse;Ana;
+1475;missing_field;01/04/2026;Cadeira;;811,63
+1483;missing_field;06/02/2026;Headset;Felipe;
+1525;missing_field;13/02/2026;Gabinete;;327,48
+1667;missing_field;27/06/2026;Monitor;Elisa;
+1691;missing_field;2026/04/01;Cadeira;;720,24
+1709;missing_field;21/04/2026;SSD 512GB;;316,30
+1714;missing_field;19/03/2026;SSD 512GB;Carla;
+1806;missing_field;25/04/2026;Webcam;Felipe;
+1826;missing_field;10/05/2026;Headset;Bruno;
+1829;missing_field;2026-03-24;Teclado;;161,94
+1861;missing_field;2026/04/26;Mouse;Felipe;
+1939;missing_field;2026/02/27;Memoria RAM 16GB;;309,29
+1962;missing_field;06/04/2026;Fonte 600W;;322,80
+1997;missing_field;01/05/2026;Gabinete;Bruno;
+2063;missing_field;2026/03/18;Teclado;;154,95
+2067;missing_field;30/01/2026;SSD 512GB;;344,79
+2100;missing_field;2026/01/19;SSD 512GB;;360,60
+2112;missing_field;2026/05/23;Gabinete;;325,20
+2204;missing_field;2026/04/15;Mouse;Bruno;
+2233;missing_field;2026-03-23;Teclado;Carla;
+2286;missing_field;2026-03-04;Webcam;Diego;
+2297;missing_field;2026/04/29;Memoria RAM 16GB;Bruno;
+2340;missing_field;2026-04-25;SSD 512GB;;313,65
+2346;missing_field;22/05/2026;Gabinete;;321,37
+2355;missing_field;13/02/2026;Mouse;Diego;
+2378;missing_field;2026/02/22;SSD 512GB;;312,26
+2397;missing_field;2026-03-21;SSD 512GB;Carla;
+2434;missing_field;07/02/2026;Teclado;Ana;
+2488;missing_field;05/04/2026;Cadeira;;778,76
+2495;missing_field;2026-01-03;Webcam;;184,29
+2529;missing_field;2026/06/04;Headset;;225,42
+2599;missing_field;2026-03-24;Fonte 600W;;339,95
+2616;missing_field;08/04/2026;Cadeira;;681,52
+2667;missing_field;2026-05-13;Fonte 600W;Elisa;
+2694;missing_field;25/03/2026;Webcam;;193,80
+2711;missing_field;12/06/2026;Memoria RAM 16GB;Felipe;
+2750;missing_field;2026/02/14;Mouse;;95,19
+2813;missing_field;04/02/2026;Gabinete;;281,70
+2829;missing_field;2026/05/12;SSD 512GB;;311,02
+2837;missing_field;2026-01-04;Cadeira;Ana;
+2844;missing_field;2026/01/22;SSD 512GB;Diego;
+2852;missing_field;2026/02/05;Headset;;247,24
+2858;missing_field;09/01/2026;Memoria RAM 16GB;Elisa;
+2863;missing_field;2026-02-06;SSD 512GB;Bruno;
+2904;missing_field;2026-01-03;Mouse;Felipe;
+2952;missing_field;30/05/2026;Monitor;;871,76
+2965;missing_field;2026/06/20;SSD 512GB;Carla;
+3080;missing_field;2026/01/19;Headset;;257,92
+3086;missing_field;2026-05-17;Monitor;;865,78
+3094;missing_field;05/01/2026;Gabinete;Felipe;
+3135;missing_field;2026-06-05;Webcam;;186,04
+3155;missing_field;2026/04/04;Monitor;;890,63
+3171;missing_field;2026-03-20;Gabinete;Elisa;
+3251;missing_field;2026-04-23;Fonte 600W;Bruno;
+3263;missing_field;2026/04/30;Cadeira;;683,62
+3351;missing_field;09/04/2026;Cadeira;Diego;
+3365;missing_field;2026/03/25;Cadeira;Carla;
+3382;missing_field;2026-03-14;SSD 512GB;;326,01
+3401;missing_field;2026-05-28;Cadeira;;677,35
+3415;missing_field;20/05/2026;Headset;Bruno;
+3516;missing_field;2026/01/10;Monitor;Felipe;
+3540;missing_field;2026/02/10;Gabinete;Diego;
+3574;missing_field;04/05/2026;Headset;Diego;
+3579;missing_field;26/04/2026;Monitor;Elisa;
+3609;missing_field;2026/04/16;Headset;;261,57
+3621;missing_field;09/06/2026;Webcam;;172,00
+3626;missing_field;2026-05-22;Cadeira;Ana;
+3636;missing_field;2026-01-27;SSD 512GB;;351,63
+3679;missing_field;2026-03-18;Monitor;Ana;
+3752;missing_field;2026-06-05;SSD 512GB;;339,23
+3795;missing_field;2026-06-28;Mouse;Bruno;
+3821;missing_field;2026-06-04;Mouse;Diego;
+3825;missing_field;2026-05-23;SSD 512GB;;327,58
+3844;missing_field;14/01/2026;Headset;Elisa;
+3927;missing_field;15/05/2026;Teclado;;163,37
+3943;missing_field;2026/03/02;Fonte 600W;;324,36
+3951;missing_field;09/03/2026;Fonte 600W;;326,53
+3959;missing_field;09/03/2026;Gabinete;Bruno;
+4023;missing_field;06/01/2026;Monitor;;867,36
+4027;missing_field;19/01/2026;Memoria RAM 16GB;;273,47
+4044;missing_field;05/03/2026;Teclado;Carla;
+4071;missing_field;2026/04/12;Headset;;260,48
+4113;missing_field;2026-03-11;SSD 512GB;Ana;
+4131;missing_field;01/05/2026;Mouse;;90,89
+4154;missing_field;2026-03-14;Webcam;;188,13
+4181;missing_field;2026-06-19;Monitor;Diego;
+4212;missing_field;03/03/2026;Mouse;;94,18
+4230;missing_field;10/02/2026;Headset;Carla;
+4254;missing_field;2026-02-20;Mouse;Ana;
+4316;missing_field;2026/06/25;Mouse;Diego;
+4330;missing_field;17/04/2026;Gabinete;;285,34
+4336;missing_field;2026-01-17;SSD 512GB;;349,49
+4351;missing_field;2026/01/27;Cadeira;;678,92
+4358;missing_field;2026-06-19;Teclado;;159,34
+4359;missing_field;07/01/2026;Gabinete;;317,02
+4377;missing_field;2026/06/18;Fonte 600W;Felipe;
+4383;missing_field;2026-03-02;SSD 512GB;Elisa;
+4387;missing_field;08/03/2026;Gabinete;Carla;
+4529;missing_field;2026-06-18;Mouse;Bruno;
+4536;missing_field;2026-04-17;Fonte 600W;;354,13
+4576;missing_field;2026-05-29;Cadeira;Elisa;
+4609;missing_field;2026/02/07;Monitor;Diego;
+4642;missing_field;2026/05/29;Webcam;Carla;
+4674;missing_field;2026/03/03;SSD 512GB;Diego;
+4694;missing_field;2026/02/23;Cadeira;Ana;
+4779;missing_field;21/01/2026;Fonte 600W;Diego;
+4797;missing_field;2026/06/09;Memoria RAM 16GB;Carla;
+4798;missing_field;12/02/2026;Teclado;;150,67
+4825;missing_field;2026/04/24;Memoria RAM 16GB;Ana;
+4928;missing_field;08/01/2026;SSD 512GB;;303,23
+4933;missing_field;2026-06-19;Memoria RAM 16GB;;279,48
+4949;missing_field;2026-01-22;Cadeira;;770,08
+4950;missing_field;20/02/2026;Gabinete;Elisa;
+4957;missing_field;2026-01-03;Mouse;Ana;
+4958;missing_field;2026-02-20;Fonte 600W;Ana;
+4991;missing_field;2026-03-28;Fonte 600W;Bruno;
+5076;missing_field;2026/06/24;Teclado;;145,79
+5107;missing_field;08/01/2026;Headset;;271,88
+5110;missing_field;2026-04-03;Memoria RAM 16GB;;287,58
+5189;missing_field;2026/05/11;Cadeira;;690,68
+5205;missing_field;2026-01-15;Memoria RAM 16GB;;266,91
+5245;missing_field;2026/04/25;Memoria RAM 16GB;;286,37
+5300;missing_field;2026/02/04;Teclado;Ana;
+5349;missing_field;23/03/2026;Gabinete;Carla;
+5380;missing_field;2026-03-11;Gabinete;Diego;
+5422;missing_field;2026/05/01;Monitor;Ana;
+5496;missing_field;07/02/2026;Mouse;;94,68
+5556;missing_field;26/05/2026;Cadeira;;816,76
+5604;missing_field;2026-06-18;Teclado;Elisa;
+5616;missing_field;2026/06/14;Webcam;Elisa;
+5631;missing_field;2026-06-22;Headset;;266,30
+5662;missing_field;2026/01/26;Cadeira;Diego;
+5665;missing_field;2026/04/23;Mouse;Carla;
+5724;missing_field;2026-05-05;Teclado;;139,70
+5742;missing_field;2026/06/27;Fonte 600W;;368,02
+5754;missing_field;2026-02-11;Monitor;Elisa;
+5783;missing_field;22/04/2026;Webcam;;190,09
+5794;missing_field;2026-03-14;Memoria RAM 16GB;;310,18
+5817;missing_field;2026/04/29;Memoria RAM 16GB;Ana;
+5833;missing_field;2026/02/28;Teclado;;158,46
+5995;missing_field;21/04/2026;Cadeira;;768,06
+6017;missing_field;2026-05-14;SSD 512GB;;307,11
+6037;missing_field;12/02/2026;Gabinete;;272,16
+6040;missing_field;01/01/2026;Memoria RAM 16GB;;284,74
+6057;missing_field;2026-05-12;Cadeira;Elisa;
+6135;missing_field;21/04/2026;SSD 512GB;Diego;
+6144;missing_field;07/03/2026;Fonte 600W;Ana;
+6175;missing_field;2026/06/28;SSD 512GB;Diego;
+6181;missing_field;13/06/2026;Monitor;Diego;
+6189;missing_field;2026-03-25;Memoria RAM 16GB;Ana;
+6236;missing_field;2026/01/14;Fonte 600W;Bruno;
+6268;missing_field;2026/03/07;Teclado;;150,64
+6292;missing_field;18/03/2026;Monitor;Carla;
+6334;missing_field;02/02/2026;Mouse;Felipe;
+6350;missing_field;01/06/2026;Cadeira;;795,82
+6358;missing_field;2026/02/13;Monitor;Felipe;
+6385;missing_field;2026/01/02;Monitor;;855,32
+6475;missing_field;2026/04/10;Teclado;;136,05
+6561;missing_field;11/03/2026;Memoria RAM 16GB;Carla;
+6572;missing_field;2026/02/01;SSD 512GB;Diego;
+6600;missing_field;03/03/2026;Teclado;;140,50
+6627;missing_field;03/05/2026;Fonte 600W;Ana;
+6642;missing_field;27/06/2026;SSD 512GB;;302,07
+6765;missing_field;17/04/2026;Teclado;;139,01
+6832;missing_field;04/05/2026;Cadeira;;682,60
+6851;missing_field;20/05/2026;SSD 512GB;;309,84
+6935;missing_field;10/04/2026;Teclado;;161,35
+7004;missing_field;24/02/2026;Gabinete;Bruno;
+7005;missing_field;10/05/2026;Headset;Bruno;
+7057;missing_field;2026-03-25;Gabinete;Elisa;
+7090;missing_field;23/06/2026;Cadeira;;691,13
+7122;missing_field;2026/01/07;Fonte 600W;;364,36
+7139;missing_field;2026-03-07;Mouse;Carla;
+7173;missing_field;2026/05/28;Monitor;;870,33
+7179;missing_field;05/05/2026;Monitor;Ana;
+7233;missing_field;2026/01/30;SSD 512GB;;305,67
+7275;missing_field;2026/05/07;Cadeira;;693,69
+7290;missing_field;2026/05/18;SSD 512GB;Diego;
+7319;missing_field;15/04/2026;Gabinete;Diego;
+7349;missing_field;2026/01/28;SSD 512GB;;318,81
+7371;missing_field;2026/06/19;Headset;Carla;
+7411;missing_field;2026/05/26;Monitor;;948,22
+7441;missing_field;2026/04/23;Fonte 600W;Elisa;
+7454;missing_field;2026-01-12;Mouse;Elisa;
+7460;missing_field;08/04/2026;Headset;Elisa;
+7480;missing_field;2026-05-20;Monitor;Felipe;
+7604;missing_field;2026-02-07;Gabinete;;320,05
+7628;missing_field;2026/01/19;Webcam;Carla;
+7638;missing_field;08/01/2026;Cadeira;;701,54
+7663;missing_field;2026-06-19;SSD 512GB;;325,70
+7668;missing_field;2026/04/10;Gabinete;;272,66
+7803;missing_field;2026-06-09;Headset;Carla;
+7858;missing_field;16/06/2026;Gabinete;Elisa;
+7908;missing_field;15/03/2026;SSD 512GB;Ana;
+7914;missing_field;28/04/2026;SSD 512GB;;303,52
+7932;missing_field;26/04/2026;Memoria RAM 16GB;Ana;
+8033;missing_field;2026-04-06;Cadeira;Elisa;
+8063;missing_field;2026/05/20;Monitor;;954,84
+8079;missing_field;03/02/2026;Fonte 600W;Bruno;
+8081;missing_field;28/01/2026;Teclado;Bruno;
+8199;missing_field;2026-05-22;Fonte 600W;Carla;
+8255;missing_field;2026-01-07;Monitor;;960,50
+8265;missing_field;2026-01-11;Monitor;Bruno;
+8433;missing_field;30/05/2026;SSD 512GB;Bruno;
+8442;missing_field;2026/05/21;Headset;Ana;
+8448;missing_field;18/03/2026;SSD 512GB;Diego;
+8477;missing_field;09/01/2026;Cadeira;Diego;
+8549;missing_field;2026-05-31;Gabinete;Diego;
+8573;missing_field;2026/03/26;Teclado;;164,86
+8606;missing_field;15/03/2026;Memoria RAM 16GB;Ana;
+8630;missing_field;2026/01/21;Gabinete;Bruno;
+8730;missing_field;2026/04/22;Memoria RAM 16GB;;265,45
+8817;missing_field;01/03/2026;Teclado;Diego;
+8875;missing_field;2026-06-30;Fonte 600W;;354,35
+8888;missing_field;03/05/2026;Cadeira;;821,92
+8904;missing_field;2026/02/22;Memoria RAM 16GB;Ana;
+8935;missing_field;2026/06/20;Monitor;;881,62
+8939;missing_field;16/05/2026;SSD 512GB;Bruno;
+8962;missing_field;16/05/2026;Fonte 600W;Ana;
+8963;missing_field;2026/04/30;Fonte 600W;;377,19
+8976;missing_field;2026-03-11;SSD 512GB;;322,96
+9001;missing_field;2026-05-06;SSD 512GB;;344,93
+9078;missing_field;2026-06-02;Fonte 600W;;345,18
+9086;missing_field;2026/01/13;Gabinete;Diego;
+9156;missing_field;01/02/2026;SSD 512GB;Elisa;
+9256;missing_field;2026-06-14;SSD 512GB;Carla;
+9289;missing_field;2026/05/14;Memoria RAM 16GB;Diego;
+9382;missing_field;2026/01/17;Monitor;Carla;
+9406;missing_field;27/06/2026;Headset;Bruno;
+9413;missing_field;12/03/2026;Memoria RAM 16GB;Diego;
+9428;missing_field;2026-04-10;Webcam;Diego;
+9582;missing_field;24/01/2026;Memoria RAM 16GB;;288,73
+9642;missing_field;27/03/2026;Teclado;;137,82
+9757;missing_field;2026-06-09;Cadeira;Bruno;
+9794;missing_field;02/01/2026;Cadeira;Elisa;
+9807;missing_field;26/04/2026;Fonte 600W;;316,73
+9814;missing_field;2026/01/16;Teclado;;156,86
+9817;missing_field;2026-02-14;Cadeira;;763,08
+9842;missing_field;13/06/2026;Teclado;Felipe;
+9933;missing_field;24/01/2026;Fonte 600W;Carla;
+9953;missing_field;2026-01-19;Gabinete;Diego;
+9989;missing_field;2026-05-15;Gabinete;;279,37
